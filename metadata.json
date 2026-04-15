@@ -1,0 +1,6 @@
+{
+  "name": "ChatPDF Webhook Uploader",
+  "description": "A clean, professional document uploader that sends files to an n8n webhook for processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
